@@ -19,7 +19,7 @@ ENV/
 *.swo
 
 # Logs
-logs/*.log
+logs/
 
 # Database
 database/*.db
