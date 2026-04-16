@@ -1,0 +1,41 @@
+# Environment variables (NEVER commit)
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+logs/*.log
+
+# Database
+database/*.db
+
+# ML Models (can be large)
+strategies/ml_models/saved/*.h5
+strategies/ml_models/saved/*.pkl
+strategies/ml_models/saved/*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test coverage
+.coverage
+htmlcov/
